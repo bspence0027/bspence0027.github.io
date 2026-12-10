@@ -1,0 +1,146 @@
+/*
+ Name: Bryson Spence
+ File Name: styles.css
+*/
+
+h1 {
+    text-align: center;
+}
+
+.bugsfav {
+    text-align: center;
+    font-size: 25px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.p1 {
+    font-size: 30px;
+    text-align: center;
+}
+
+.start {
+    background-image:url(https://img.blendswap.com/archive/images/2011/09/blend_18419/metalix_grass_2_big_f6ba01a2e6586611b986b250d16f840f378ec241.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+.lunamoth {
+    background-image: url(https://compassgm.co.uk/wp-content/uploads/2024/01/watering-grass-at-night-2-image.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+.mothimage {
+    display: block;
+    margin: 0 auto;
+}
+
+.lunatext {
+    text-align: center;
+    margin-top: 20vh;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.pspecial {
+    font-size: 40px;
+    text-align: center;
+    color: white;
+}
+
+.pspecial2 {
+    font-size: 25px;
+    text-align: center;
+    color: white;
+}
+
+.boldjumpingspider {
+    background-image: url(https://news.mgcafe.uky.edu/sites/news.ca.uky.edu/files/styles/featured_media/public/WhiteOaks_MB_0.jpg.webp);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+.pspider {
+    font-size: 40px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    background-color: aliceblue;
+}
+
+.spidertext {
+    text-align: center;
+    margin-top: 20vh;
+    margin-bottom: 12px;
+    color: rgb(0, 0, 0);
+    background-color: white;
+}
+
+.pspider2 {
+    font-size: 25px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    background-color: white;
+}
+
+.blackwidow {
+    background-image: url(https://wwfint.awsassets.panda.org/img/original/img_20191017_124521.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+.isopod {
+    background-image: url(https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/490292533_9261409387260585_2646848286547113967_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=s2048x1152&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=cTaVkrnM7PQQ7kNvwHWrunC&_nc_oc=AdrHLgWbdiw_JWWsO_YL2GDm-J4fh0C2GEcPc2Omxq7FdWpqHn64NBDe9Uzg9xyXANg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=9hGJmJzjw1c3Tc4nN6_Cyg&_nc_ss=7b389&oh=00_AQWZzM3JeSXu9BJxdBPhMgkztNjHA6yf2CpfWVzXUmWepA&oe=6B1FEC58);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+.extras {
+    text-align: center;
+    color: white;
+}
+
+.extrasb {
+    background-image: url(https://images.squarespace-cdn.com/content/v1/6207ead84470b72df2c89202/ced2cf89-a3d7-464c-a890-28a98f138a64/dark+sky+lit+up.jpg?format=1500w);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+.audio {
+    display: block;
+    margin: 0 auto;
+}
+
+.extrasone {
+    color: white;
+    font-size: 25px;
+    text-align: center;
+}
+
+.extrash {
+    color: white;
+    text-align: center;
+}
+
+.ordered {
+    color: white;
+    font-size: 20px;
+}
+
+.table {
+    color: white;
+    font-size: 25px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+}
